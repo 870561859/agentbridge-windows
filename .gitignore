@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.zip
+*.pem
+*.key
+known_hosts
+identity.bin
+settings.json
+.DS_Store
+Thumbs.db
